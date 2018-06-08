@@ -19,7 +19,7 @@ In this tutorial WarezBot will be installed in ``/app/WarezBot``
 
 
 - Open Terminal
--
+  - Test
 
 
 
