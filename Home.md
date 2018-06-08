@@ -4,7 +4,7 @@
 
 * [Installation](https://github.com/enzobes/WarezBot/wiki/Installation)
 
-### How to install WarezBot as Daemon ? 
+### How to install WarezBot as Daemon ? (See you soon)
 
 * Installation as Daemon
 
