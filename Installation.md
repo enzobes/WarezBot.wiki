@@ -2,14 +2,16 @@
 
 ***
 
+Praesent commodo cursus magna[^note], Sed posuere consectetur est at
+lobortis. Vel scelerisque nisl consectetur et[^othernote].
 
 ### Operating Systems available: 
-* [Linux](https://github.com/enzobes/WarezBot/wiki/Installation#Linux)
+* [Linux](#Linux)
 * Docker
 * Windows
 
 ***
 
-## Linux
+## Linux <a id="Linux"></a>
 
 
