@@ -4,7 +4,7 @@
 
 
 ### Operating Systems available: 
-* Linux
+* [Linux](https://github.com/enzobes/WarezBot/wiki/Installation#Linux)
 * Docker
 * Windows
 
