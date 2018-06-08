@@ -2,9 +2,6 @@
 
 ***
 
-Praesent commodo cursus magna[^note], Sed posuere consectetur est at
-lobortis. Vel scelerisque nisl consectetur et[^othernote].
-
 ### Operating Systems available: 
 * [Linux](#Linux)
 
