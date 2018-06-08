@@ -15,7 +15,11 @@ lobortis. Vel scelerisque nisl consectetur et[^othernote].
 ***
 
 ## Linux <a id="Linux"></a>
+In this tutorial WarezBot will be installed in ``/app/WarezBot``
 
+
+- Open Terminal
+-
 
 
 
@@ -35,7 +39,7 @@ $ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY enzobes/warezbot:lat
 
 - If you using **Kitematic** don't forget to put your LAYER13 API KEY in Environment Variables: 
 
-[See here](https://i.imgur.com/jhM2MZf.png)
+![See here](https://i.imgur.com/jhM2MZf.png)
 
 
 ## Windows<a id="Windows"></a>
