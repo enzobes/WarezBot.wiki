@@ -28,7 +28,7 @@ In this tutorial WarezBot will be installed in ``/app/WarezBot``
 ```
 $ git clone https://github.com/enzobes/WarezBot.git
 $ cd WarezBot
-$ pyt
+$ python3 WarezBot.py -k YOUR_LAYER13_API_KEY -b YOUR_DISCORD_BOT_TOKEN
 ```
 
 
