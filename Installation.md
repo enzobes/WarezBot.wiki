@@ -23,20 +23,30 @@ In this tutorial WarezBot will be installed in ``/app/WarezBot``
 ## Docker<a id="Docker"></a>
 You can install WarezBot on device that support Docker or Kitematic with [the official Docker Container](https://hub.docker.com/r/enzobes/warezbot/)
 
-- To run container in **CLI** do the following:
+### To run container in _CLI_:
 ```
 $ docker pull enzobes/warezbot
 $ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest
 ```
-If you had clone the repo and you want to build container for Dockerfile do the following: 
+### To build container from _GitHub_ repo:
+Installation directory : `/app/Warezbot`
+- Open Terminal
+- Install Git
+  - Ubuntu: `$ sudo apt-get install git`
+  - RedHat/CentOS : ` $ sudo yum install git `
+
+- Type the following commands:
+
 ```
+$ git clone https://github.com/enzobes/WarezBot.git
+$ cd WarezBot
 $ docker build -t warezbot:latest .
-$ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY enzobes/warezbot:latest
+$ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest 
 ```
 
 - If you using **Kitematic** don't forget to put your LAYER13 API KEY in Environment Variables: 
 
-![See here](https://i.imgur.com/jhM2MZf.png)
+![See here](https://i.imgur.com/kZkOK87.png)
 
 
 ## Windows<a id="Windows"></a>
