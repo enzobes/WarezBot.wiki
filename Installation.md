@@ -26,7 +26,7 @@ You can install WarezBot on device that support Docker or Kitematic with [the of
 - To run container in **CLI** do the following:
 ```
 $ docker pull enzobes/warezbot
-$ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY enzobes/warezbot:latest
+$ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest
 ```
 If you had clone the repo and you want to build container for Dockerfile do the following: 
 ```
