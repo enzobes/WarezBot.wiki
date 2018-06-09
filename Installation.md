@@ -64,3 +64,5 @@ $ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DI
 
 
 ## Windows<a id="Windows"></a>
+
+Try Docker with [Kitematic](#Docker) it's a beautiful thing !
