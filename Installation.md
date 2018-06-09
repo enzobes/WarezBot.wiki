@@ -31,9 +31,9 @@ $ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DI
 ### To build container from _GitHub_ repo:
 Installation directory : `/app/Warezbot`
 - Open Terminal
-- Install Git
-  - Ubuntu: `$ sudo apt-get install git`
-  - RedHat/CentOS : ` $ sudo yum install git `
+- Install **Git**
+  - **Ubuntu**: `$ sudo apt-get install git`
+  - **RedHat/CentOS** : ` $ sudo yum install git `
 
 - Type the following commands:
 
@@ -44,7 +44,7 @@ $ docker build -t warezbot:latest .
 $ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest 
 ```
 
-- If you using **Kitematic** don't forget to put your LAYER13 API KEY in Environment Variables: 
+- If you using **Kitematic** don't forget to put your layer13 api key and your bot token in Environment Variables: 
 
 ![See here](https://i.imgur.com/R74eO56.png)
 
