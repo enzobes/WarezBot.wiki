@@ -32,8 +32,8 @@ $ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DI
 Installation directory : `/app/Warezbot`
 - Open Terminal
 - Install **Git**
-  - **Ubuntu**: `$ sudo apt-get install git`
-  - **RedHat/CentOS** : ` $ sudo yum install git `
+  - Ubuntu: `$ sudo apt-get install git`
+  - RedHat/CentOS : ` $ sudo yum install git `
 
 - Type the following commands:
 
