@@ -1,4 +1,5 @@
 ### This guide assume you have Python 3.X installed already. Python 2.x is not supported.
+In this tutorial WarezBot will be installed in ``/app/WarezBot``
 
 ***
 
@@ -12,11 +13,24 @@
 ***
 
 ## Linux <a id="Linux"></a>
-In this tutorial WarezBot will be installed in ``/app/WarezBot``
-
 
 - Open Terminal
-  - Test
+- Install required
+  - `$ python3 -m pip install -U discord.py`
+  - `$ python3 -m pip install -r requirements.txt`
+
+- Install **Git**
+  - Ubuntu: `$ sudo apt-get install git`
+  - RedHat/CentOS : ` $ sudo yum install git `
+
+- Type the following commands:
+
+```
+$ git clone https://github.com/enzobes/WarezBot.git
+$ cd WarezBot
+$ pyt
+```
+
 
 
 
