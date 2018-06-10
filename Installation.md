@@ -16,8 +16,7 @@ In this tutorial WarezBot will be installed in ``/app/WarezBot``
 
 - Open Terminal
 - Install required
-  - `$ python3 -m pip install -U discord.py`
-  - `$ python3 -m pip install -r requirements.txt`
+  - `$ sudo python3 -m pip install -r requirements.txt`
 
 - Install **Git**
   - Ubuntu: `$ sudo apt-get install git`
