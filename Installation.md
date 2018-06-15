@@ -1,5 +1,5 @@
 ### This guide assume you have Python 3.4 or higher installed already. 
-Python 2.x, 3.3 or below is **NOT **supported.
+Python 2.x, 3.3 or below is **NOT**supported.
 In this tutorial WarezBot will be installed in ``/app/WarezBot``
 
 ***
