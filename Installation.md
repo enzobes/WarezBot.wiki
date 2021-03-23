@@ -28,7 +28,7 @@ In this tutorial WarezBot will be installed in ``/app/WarezBot``
 ```
 $ git clone https://github.com/enzobes/WarezBot.git
 $ cd WarezBot
-$ python3 WarezBot.py -k YOUR_LAYER13_API_KEY -b YOUR_DISCORD_BOT_TOKEN
+$ python3 WarezBot.py -b YOUR_DISCORD_BOT_TOKEN
 ```
 
 
@@ -40,7 +40,7 @@ You can install WarezBot on device that support Docker or Kitematic with [the of
 ### To run container in _CLI_:
 ```
 $ docker pull enzobes/warezbot
-$ docker run -d --name warezbot -e LAYER13_API=YOUR_API_KEY -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest
+$ docker run -d --name warezbot -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest
 ```
 ### To build container from _GitHub_ repo:
 Installation directory : `/app/Warezbot`
@@ -55,7 +55,7 @@ Installation directory : `/app/Warezbot`
 $ git clone https://github.com/enzobes/WarezBot.git
 $ cd WarezBot
 $ docker build -t warezbot:latest .
-$ docker run -d --name warezbot -e LAYER13_API:YOUR_API_KEY -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest 
+$ docker run -d --name warezbot -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest 
 ```
 
 - If you using **Kitematic** don't forget to put your layer13 api key and your bot token in Environment Variables: 
