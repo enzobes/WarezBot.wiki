@@ -37,11 +37,6 @@ $ python3 WarezBot.py -b YOUR_DISCORD_BOT_TOKEN
 ## Docker<a id="Docker"></a>
 You can install WarezBot on device that support Docker or Kitematic with [the official Docker Container](https://hub.docker.com/r/enzobes/warezbot/)
 
-### To run container in _CLI_:
-```
-$ docker pull enzobes/warezbot
-$ docker run -d --name warezbot -e TOKEN_BOT=YOUR_DISCORD_BOT_TOKEN  enzobes/warezbot:latest
-```
 ### To build container from _GitHub_ repo:
 Installation directory : `/app/Warezbot`
 - Open Terminal
